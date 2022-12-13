@@ -5,7 +5,7 @@ The Story with the ID #86 implemented the basic functionality to change the lang
 
 `import {useTranslation} from "react-i18next";`
 
-`export const Text = () => {
+```export const Text = () => {
     const {t, i18n} = useTranslation();
     return(
         <div>
@@ -16,5 +16,5 @@ The Story with the ID #86 implemented the basic functionality to change the lang
                 {(t("spellcheckText"))} <br/>
             </div>
         </div>
-    )`
+    )```
 `};`
