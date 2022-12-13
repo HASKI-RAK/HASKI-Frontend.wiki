@@ -5,9 +5,9 @@ The Story with the ID #86 implemented the basic functionality to change the lang
 
 |Example code how to use:| Example image: |
 |------------------------|----------------|
-|```ts|
-|import {useTranslation} from "react-i18next";|
-|                                             |
+|```ts
+import {useTranslation} from "react-i18next";
+                                             |
 |export const Text = () => {|
 |    const {t, i18n} = useTranslation();|
 |    return(|
