@@ -60,7 +60,7 @@ LoginForm presents a form for the user to login.
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.tsx:30](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/LoginForm/LoginForm.tsx#L30)
+[src/components/LoginForm/LoginForm.tsx:29](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/LoginForm/LoginForm.tsx#L29)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[src/pages/App/App.tsx:11](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/pages/App/App.tsx#L11)
+[src/pages/App/App.tsx:11](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/pages/App/App.tsx#L11)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[src/pages/Dashboard/Dashboard.tsx:6](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/pages/Dashboard/Dashboard.tsx#L6)
+[src/pages/Dashboard/Dashboard.tsx:6](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/pages/Dashboard/Dashboard.tsx#L6)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[src/components/DropdownLanguage/DropdownLanguage.tsx:7](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/DropdownLanguage/DropdownLanguage.tsx#L7)
+[src/components/DropdownLanguage/DropdownLanguage.tsx:7](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/DropdownLanguage/DropdownLanguage.tsx#L7)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphILS.tsx:34](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Questionnaire/GraphILS.tsx#L34)
+[src/components/Questionnaire/GraphILS.tsx:34](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Questionnaire/GraphILS.tsx#L34)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphListK.tsx:256](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Questionnaire/GraphListK.tsx#L256)
+[src/components/Questionnaire/GraphListK.tsx:256](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Questionnaire/GraphListK.tsx#L256)
 
 ___
 
@@ -146,7 +146,7 @@ ___
 
 #### Defined in
 
-[src/pages/Home/Home.tsx:8](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/pages/Home/Home.tsx#L8)
+[src/pages/Home/Home.tsx:8](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/pages/Home/Home.tsx#L8)
 
 ___
 
@@ -166,7 +166,7 @@ ___
 
 #### Defined in
 
-[src/pages/Login/Login.tsx:12](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/pages/Login/Login.tsx#L12)
+[src/pages/Login/Login.tsx:12](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/pages/Login/Login.tsx#L12)
 
 ___
 
@@ -186,7 +186,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
+[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
 
 ___
 
@@ -206,7 +206,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
+[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionListK.tsx:185](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Questionnaire/ResultDescriptionListK.tsx#L185)
+[src/components/Questionnaire/ResultDescriptionListK.tsx:185](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Questionnaire/ResultDescriptionListK.tsx#L185)
 
 ___
 
@@ -234,7 +234,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:140](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Questionnaire/TableILS.tsx#L140)
+[src/components/Questionnaire/TableILS.tsx:140](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Questionnaire/TableILS.tsx#L140)
 
 ___
 
@@ -248,7 +248,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableListK.tsx:73](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Questionnaire/TableListK.tsx#L73)
+[src/components/Questionnaire/TableListK.tsx:73](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Questionnaire/TableListK.tsx#L73)
 
 ___
 
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-[src/components/Text/Text.tsx:3](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/components/Text/Text.tsx#L3)
+[src/components/Text/Text.tsx:3](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/components/Text/Text.tsx#L3)
 
 ___
 
@@ -276,7 +276,7 @@ ___
 
 #### Defined in
 
-[src/pages/ThemePresentation/ThemePresentation.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/pages/ThemePresentation/ThemePresentation.tsx#L46)
+[src/pages/ThemePresentation/ThemePresentation.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/pages/ThemePresentation/ThemePresentation.tsx#L46)
 
 ___
 
@@ -290,4 +290,4 @@ ___
 
 #### Defined in
 
-[src/shared/logBuffer.config.ts:4](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/91c6973/src/shared/logBuffer.config.ts#L4)
+[src/shared/logBuffer.config.ts:4](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/f8737bc/src/shared/logBuffer.config.ts#L4)
