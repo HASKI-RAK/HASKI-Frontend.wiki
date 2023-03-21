@@ -66,7 +66,7 @@ in LoginFormProps.useLoginForm or LoginFormProps.onSubmit and LoginFormProps.onV
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.tsx:32](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/LoginForm/LoginForm.tsx#L32)
+[src/components/LoginForm/LoginForm.tsx:32](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/LoginForm/LoginForm.tsx#L32)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[src/pages/App/App.tsx:11](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/pages/App/App.tsx#L11)
+[src/pages/App/App.tsx:11](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/pages/App/App.tsx#L11)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/pages/Dashboard/Dashboard.tsx:6](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/pages/Dashboard/Dashboard.tsx#L6)
+[src/pages/Dashboard/Dashboard.tsx:6](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/pages/Dashboard/Dashboard.tsx#L6)
 
 ___
 
@@ -109,6 +109,32 @@ DropdownLanguage is a dropdown menu that allows the user to change the language 
 **`Remarks`**
 
 The language is stored in the local storage and is used to set the language of the application.
+```ts 
+import {useTranslation} from "react-i18next";
+                                            
+export const Text = () => {
+   const {t, i18n} = useTranslation();
+   return(
+       <div>
+           <div>
+               Current Language: {i18n.language} <br/>
+               {(t("previousText"))} <br/>
+               {(t("nextText"))} <br/>
+               {(t("spellcheckText"))} <br/>
+          </div>
+       </div>
+   )
+};
+```
+| Language: German | Language: English |
+|--|--|
+| <img src="https://user-images.githubusercontent.com/92084464/207361066-d8aafa32-7506-4fdd-9242-f2356a4f6d0c.png" width="150"/> | <img src="https://user-images.githubusercontent.com/92084464/207364081-736c6f37-db9a-4db5-9ca7-5432788e072e.png" width="150"/> |
+If a component uses i18n or useTranslation(), then i18n must be mocked in the corresponding Jest test. The mock is placed above the describe statement.
+```ts
+jest.mock('react-i18next', () => ({
+   useTranslation: () => ({t: (key:string) => key})
+}));
+```
 
 #### Returns
 
@@ -118,7 +144,7 @@ The language is stored in the local storage and is used to set the language of t
 
 #### Defined in
 
-[src/components/DropdownLanguage/DropdownLanguage.tsx:14](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/DropdownLanguage/DropdownLanguage.tsx#L14)
+[src/components/DropdownLanguage/DropdownLanguage.tsx:39](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/DropdownLanguage/DropdownLanguage.tsx#L39)
 
 ___
 
@@ -132,7 +158,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphILS.tsx:34](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Questionnaire/GraphILS.tsx#L34)
+[src/components/Questionnaire/GraphILS.tsx:34](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Questionnaire/GraphILS.tsx#L34)
 
 ___
 
@@ -146,7 +172,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphListK.tsx:256](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Questionnaire/GraphListK.tsx#L256)
+[src/components/Questionnaire/GraphListK.tsx:256](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Questionnaire/GraphListK.tsx#L256)
 
 ___
 
@@ -160,7 +186,7 @@ ___
 
 #### Defined in
 
-[src/pages/Home/Home.tsx:8](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/pages/Home/Home.tsx#L8)
+[src/pages/Home/Home.tsx:8](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/pages/Home/Home.tsx#L8)
 
 ___
 
@@ -180,7 +206,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
+[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
 
 ___
 
@@ -200,7 +226,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
+[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
 
 ___
 
@@ -214,7 +240,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionListK.tsx:185](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Questionnaire/ResultDescriptionListK.tsx#L185)
+[src/components/Questionnaire/ResultDescriptionListK.tsx:185](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Questionnaire/ResultDescriptionListK.tsx#L185)
 
 ___
 
@@ -228,7 +254,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:140](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Questionnaire/TableILS.tsx#L140)
+[src/components/Questionnaire/TableILS.tsx:140](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Questionnaire/TableILS.tsx#L140)
 
 ___
 
@@ -242,7 +268,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableListK.tsx:73](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Questionnaire/TableListK.tsx#L73)
+[src/components/Questionnaire/TableListK.tsx:73](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Questionnaire/TableListK.tsx#L73)
 
 ___
 
@@ -256,7 +282,7 @@ ___
 
 #### Defined in
 
-[src/components/Text/Text.tsx:3](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/components/Text/Text.tsx#L3)
+[src/components/Text/Text.tsx:3](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/components/Text/Text.tsx#L3)
 
 ___
 
@@ -270,7 +296,7 @@ ___
 
 #### Defined in
 
-[src/pages/ThemePresentation/ThemePresentation.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/pages/ThemePresentation/ThemePresentation.tsx#L46)
+[src/pages/ThemePresentation/ThemePresentation.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/pages/ThemePresentation/ThemePresentation.tsx#L46)
 
 ___
 
@@ -284,7 +310,7 @@ ___
 
 #### Defined in
 
-[src/shared/logBuffer.config.ts:4](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/shared/logBuffer.config.ts#L4)
+[src/shared/logBuffer.config.ts:4](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/shared/logBuffer.config.ts#L4)
 
 ___
 
@@ -316,4 +342,4 @@ This is done in the useLogin hook.
 
 #### Defined in
 
-[src/pages/Login/Login.tsx:30](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/a35720e/src/pages/Login/Login.tsx#L30)
+[src/pages/Login/Login.tsx:30](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/54de156/src/pages/Login/Login.tsx#L30)
