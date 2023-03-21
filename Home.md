@@ -1,39 +1,32 @@
+# HASKI-Frontend
 
-Welcome to the HASKI-Frontend wiki!
+The bridge between AI backend models and LMS, wrapped in a web application.
 
-# Internationalization
-The Story with the ID #86 implemented the basic functionality to change the language between German (default) and English. The translation-json-files are located at shared/translation and are used by the internationalisation. The class uses the i18n (i + _nternationalizatio(18 letters)_ + n) library. The Language is selected via a Dropdown (LanguageDropdown) and saved to the localStorage of the browser.
+The complete **technical documentation** can be found [here](Exports).
 
-### Example code: 
+## Setup
 
-```ts 
-import {useTranslation} from "react-i18next";
-                                             
-export const Text = () => {
-    const {t, i18n} = useTranslation();
-    return(
-        <div>
-            <div>
-                Current Language: {i18n.language} <br/>
-                {(t("previousText"))} <br/>
-                {(t("nextText"))} <br/>
-                {(t("spellcheckText"))} <br/>
-           </div>
-        </div>
-    )
-};
-```
-___
-### Example code outcome:
-  
-| Language: German | Language: English |
-|--|--|
-| <img src="https://user-images.githubusercontent.com/92084464/207361066-d8aafa32-7506-4fdd-9242-f2356a4f6d0c.png" width="150"/> | <img src="https://user-images.githubusercontent.com/92084464/207364081-736c6f37-db9a-4db5-9ca7-5432788e072e.png" width="150"/> |
+- Install a JavaScript Runtime like [Node.js](https://nodejs.org/).
+- If you choose to use yarn as a package manager, install it globally via `npm install --global yarn`, otherwise use the `npm` equivalents in the following steps.
+- Navigate into the root project directory, where `package.json` lays.
+- Install the project dependencies via `yarn install`
+- Add a .env.development file and add the value `"BACKEND=http://localhost:5000"`
+- For production add a .env.development file and change the its content into your actual backend adress, e.g. `BACKEND="https://84.213.212.2:5001"`
 
-### Jest Tests mit UseTranslation
-Falls eine Komponente i18n bzw. useTranslation() benutzt, dann muss im dazugehörigen Jest-Test i18n gemockt werden. Das Mock wird oberhalb vom describe Statement platziert.
-```ts
-jest.mock('react-i18next', () => ({
-    useTranslation: () => ({t: (key:string) => key})
-}));
-```
+### Scripts
+
+- Run for development: `yarn start`
+- Build: `yarn build`
+- Run tests: `yarn test`
+- For linting: `yarn lint`
+
+### IDE
+
+Optional plugins for your development environment:
+| Plugin | README | Explanaition |
+| ------ | ------ | ------ |
+| SonarCube | https://www.sonarqube.org/ | SonarCloud will automatically scan the code for required standards and notify you in the merge request. |
+| Babel JavaScript | https://babeljs.io/ | Compiles JavaScript. |
+| ESLint | https://eslint.org/ | ESLint statically analyzes your code to quickly find problems. |
+| JavaScript and TypeScript | https://github.com/microsoft/vscode-typescript-next.git | TypeScript version used to power JavaScript and TypeScript IntelliSense. |
+| Npm Intellisense | https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense | Code completion for imports. |
