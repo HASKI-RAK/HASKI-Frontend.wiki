@@ -28,13 +28,16 @@
 - [TableListK](../wiki/Modules#tablelistk)
 - [Text](../wiki/Modules#text)
 - [ThemePresentation](../wiki/Modules#themepresentation)
-- [logBuffer](../wiki/Modules#logbuffer)
 
 ### Pages Functions
 
 - [App](../wiki/Modules#app)
 - [Login](../wiki/Modules#login)
 - [MainFrame](../wiki/Modules#mainframe)
+
+### Shared Functions
+
+- [logBuffer](../wiki/Modules#logbuffer)
 
 ## Variables
 
@@ -64,7 +67,7 @@ It contains the breadcrumbs of the application and is used in the main frame. *
 
 #### Defined in
 
-[src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx:13](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx#L13)
+[src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx:13](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx#L13)
 
 ___
 
@@ -85,7 +88,7 @@ It contains legal information and links to the imprint and privacy policy.
 
 #### Defined in
 
-[src/components/Footer/Footer.tsx:16](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Footer/Footer.tsx#L16)
+[src/components/Footer/Footer.tsx:16](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Footer/Footer.tsx#L16)
 
 ___
 
@@ -105,7 +108,7 @@ It contains the topics menu as a way to navigate through the application.
 
 #### Defined in
 
-[src/components/LocalNav/LocalNav.tsx:11](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/LocalNav/LocalNav.tsx#L11)
+[src/components/LocalNav/LocalNav.tsx:11](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/LocalNav/LocalNav.tsx#L11)
 
 ___
 
@@ -132,7 +135,7 @@ in LoginFormProps.useLoginForm or LoginFormProps.onSubmit and LoginFormProps.onV
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.tsx:32](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/LoginForm/LoginForm.tsx#L32)
+[src/components/LoginForm/LoginForm.tsx:32](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/LoginForm/LoginForm.tsx#L32)
 
 ___
 
@@ -154,7 +157,7 @@ It does not contain any logic yet, since the data is not yet available.
 
 #### Defined in
 
-[src/components/MenuBar/MenuBar.tsx:31](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/MenuBar/MenuBar.tsx#L31)
+[src/components/MenuBar/MenuBar.tsx:31](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/MenuBar/MenuBar.tsx#L31)
 
 ___
 
@@ -170,7 +173,7 @@ ___
 
 #### Defined in
 
-[src/pages/Dashboard/Dashboard.tsx:6](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/pages/Dashboard/Dashboard.tsx#L6)
+[src/pages/Dashboard/Dashboard.tsx:6](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/pages/Dashboard/Dashboard.tsx#L6)
 
 ___
 
@@ -218,7 +221,7 @@ jest.mock('react-i18next', () => ({
 
 #### Defined in
 
-[src/components/DropdownLanguage/DropdownLanguage.tsx:39](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/DropdownLanguage/DropdownLanguage.tsx#L39)
+[src/components/DropdownLanguage/DropdownLanguage.tsx:39](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/DropdownLanguage/DropdownLanguage.tsx#L39)
 
 ___
 
@@ -232,7 +235,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphILS.tsx:34](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Questionnaire/GraphILS.tsx#L34)
+[src/components/Questionnaire/GraphILS.tsx:34](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Questionnaire/GraphILS.tsx#L34)
 
 ___
 
@@ -246,7 +249,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphListK.tsx:256](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Questionnaire/GraphListK.tsx#L256)
+[src/components/Questionnaire/GraphListK.tsx:256](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Questionnaire/GraphListK.tsx#L256)
 
 ___
 
@@ -260,7 +263,7 @@ ___
 
 #### Defined in
 
-[src/pages/Home/Home.tsx:8](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/pages/Home/Home.tsx#L8)
+[src/pages/Home/Home.tsx:8](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/pages/Home/Home.tsx#L8)
 
 ___
 
@@ -280,7 +283,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
+[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
 
 ___
 
@@ -300,7 +303,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
+[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
 
 ___
 
@@ -314,7 +317,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionListK.tsx:185](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Questionnaire/ResultDescriptionListK.tsx#L185)
+[src/components/Questionnaire/ResultDescriptionListK.tsx:185](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Questionnaire/ResultDescriptionListK.tsx#L185)
 
 ___
 
@@ -328,7 +331,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:140](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Questionnaire/TableILS.tsx#L140)
+[src/components/Questionnaire/TableILS.tsx:140](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Questionnaire/TableILS.tsx#L140)
 
 ___
 
@@ -342,7 +345,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableListK.tsx:73](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Questionnaire/TableListK.tsx#L73)
+[src/components/Questionnaire/TableListK.tsx:73](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Questionnaire/TableListK.tsx#L73)
 
 ___
 
@@ -356,7 +359,7 @@ ___
 
 #### Defined in
 
-[src/components/Text/Text.tsx:3](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/components/Text/Text.tsx#L3)
+[src/components/Text/Text.tsx:3](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/components/Text/Text.tsx#L3)
 
 ___
 
@@ -370,21 +373,7 @@ ___
 
 #### Defined in
 
-[src/pages/ThemePresentation/ThemePresentation.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/pages/ThemePresentation/ThemePresentation.tsx#L46)
-
-___
-
-### logBuffer
-
-▸ **logBuffer**(): `void`
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[src/shared/logBuffer.config.ts:4](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/shared/logBuffer.config.ts#L4)
+[src/pages/ThemePresentation/ThemePresentation.tsx:46](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/pages/ThemePresentation/ThemePresentation.tsx#L46)
 
 ___
 
@@ -408,7 +397,7 @@ The Theme is injected here. Additionally, the AuthProvider is used to provide th
 
 #### Defined in
 
-[src/pages/App/App.tsx:20](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/pages/App/App.tsx#L20)
+[src/pages/App/App.tsx:20](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/pages/App/App.tsx#L20)
 
 ___
 
@@ -438,7 +427,7 @@ This is done in the useLogin hook.
 
 #### Defined in
 
-[src/pages/Login/Login.tsx:30](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/pages/Login/Login.tsx#L30)
+[src/pages/Login/Login.tsx:30](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/pages/Login/Login.tsx#L30)
 
 ___
 
@@ -462,4 +451,22 @@ Help, Global settings and User settings are also included in the menu bar.
 
 #### Defined in
 
-[src/pages/MainFrame/MainFrame.tsx:21](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/4c2780d/src/pages/MainFrame/MainFrame.tsx#L21)
+[src/pages/MainFrame/MainFrame.tsx:18](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/pages/MainFrame/MainFrame.tsx#L18)
+
+___
+
+## Shared Functions
+
+### logBuffer
+
+▸ **logBuffer**(): `void`
+
+This function is used to log all the messages in the console and also store them in a ring buffer.
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[src/shared/logBuffer.config.ts:8](https://github.com/HASKI-Kempten/HASKI-Frontend/blob/6e05ad9/src/shared/logBuffer.config.ts#L8)
