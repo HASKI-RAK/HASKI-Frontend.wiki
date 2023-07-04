@@ -83,11 +83,14 @@
 - [header\_style](../wiki/Exports#header_style)
 - [header\_style](../wiki/Exports#header_style-1)
 - [i18next](../wiki/Exports#i18next)
+- [initReactI18next](../wiki/Exports#initreacti18next)
 - [middle\_style](../wiki/Exports#middle_style)
 - [middle\_style](../wiki/Exports#middle_style-1)
+- [mockServices](../wiki/Exports#mockservices)
 - [nodeTypes](../wiki/Exports#nodetypes)
 - [node\_style](../wiki/Exports#node_style)
 - [node\_style](../wiki/Exports#node_style-1)
+- [reactI18Next](../wiki/Exports#reacti18next)
 
 ### Services Variables
 
@@ -159,6 +162,7 @@
 - [GraphILS](../wiki/Exports#graphils)
 - [GraphListK](../wiki/Exports#graphlistk)
 - [Home](../wiki/Exports#home)
+- [I18nextProvider](../wiki/Exports#i18nextprovider)
 - [ILSDimension](../wiki/Exports#ilsdimension)
 - [ILSInterpretation](../wiki/Exports#ilsinterpretation)
 - [Imprint](../wiki/Exports#imprint)
@@ -179,6 +183,7 @@
 - [Text](../wiki/Exports#text)
 - [ThemePresentation](../wiki/Exports#themepresentation)
 - [Topic](../wiki/Exports#topic-1)
+- [create](../wiki/Exports#create)
 - [createAuthSlice](../wiki/Exports#createauthslice)
 - [createCourseSlice](../wiki/Exports#createcourseslice)
 - [createCoursesSlice](../wiki/Exports#createcoursesslice)
@@ -198,6 +203,7 @@
 - [getSortedLearningPath](../wiki/Exports#getsortedlearningpath)
 - [getSubscaleScore](../wiki/Exports#getsubscalescore)
 - [getUser](../wiki/Exports#getuser)
+- [mockReactFlow](../wiki/Exports#mockreactflow)
 - [postLogin](../wiki/Exports#postlogin)
 - [postLoginCredentials](../wiki/Exports#postlogincredentials)
 - [redirectMoodleLogin](../wiki/Exports#redirectmoodlelogin)
@@ -217,6 +223,7 @@
 - [useProjectDescriptionCard](../wiki/Exports#useprojectdescriptioncard)
 - [useProjectDescriptionStepper](../wiki/Exports#useprojectdescriptionstepper)
 - [useStore](../wiki/Exports#usestore)
+- [useTranslation](../wiki/Exports#usetranslation)
 
 ### Pages Functions
 
@@ -2209,6 +2216,23 @@ node_modules/i18next/index.d.ts:1396
 
 ___
 
+### initReactI18next
+
+• `Const` **initReactI18next**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `init` | `Mock`<`any`, `any`\> |
+| `type` | `string` |
+
+#### Defined in
+
+[__mocks__/react-i18next.ts:15](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/__mocks__/react-i18next.ts#L15)
+
+___
+
 ### middle\_style
 
 • `Const` **middle\_style**: `Object`
@@ -2244,6 +2268,20 @@ ___
 #### Defined in
 
 [src/common/utils/Theme/Theme.ts:168](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L168)
+
+___
+
+### mockServices
+
+• `Const` **mockServices**: `Object`
+
+#### Index signature
+
+▪ [key: `string`]: `jest.Mock`
+
+#### Defined in
+
+[jest.setup.ts:98](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/jest.setup.ts#L98)
 
 ___
 
@@ -2304,6 +2342,16 @@ ___
 #### Defined in
 
 [src/common/utils/Theme/Theme.ts:122](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L122)
+
+___
+
+### reactI18Next
+
+• `Const` **reactI18Next**: `any`
+
+#### Defined in
+
+[__mocks__/react-i18next.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/__mocks__/react-i18next.ts#L1)
 
 ___
 
@@ -4908,6 +4956,26 @@ ___
 
 ___
 
+### I18nextProvider
+
+▸ **I18nextProvider**(`«destructured»`): `any`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `«destructured»` | `any` |
+
+#### Returns
+
+`any`
+
+#### Defined in
+
+[__mocks__/react-i18next.ts:20](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/__mocks__/react-i18next.ts#L20)
+
+___
+
 ### ILSDimension
 
 ▸ **ILSDimension**(`dimensionNumber`, `score`, `onlyEnglish?`): `string`
@@ -5258,6 +5326,38 @@ ___
 #### Defined in
 
 [src/pages/Topic/Topic.tsx:167](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Topic/Topic.tsx#L167)
+
+___
+
+### create
+
+▸ **create**(): <S\>(`createState`: `StateCreator`<`S`\>) => `UseBoundStore`<`StoreApi`<`S`\>\>
+
+#### Returns
+
+`fn`
+
+▸ <`S`\>(`createState`): `UseBoundStore`<`StoreApi`<`S`\>\>
+
+##### Type parameters
+
+| Name |
+| :------ |
+| `S` |
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `createState` | `StateCreator`<`S`\> |
+
+##### Returns
+
+`UseBoundStore`<`StoreApi`<`S`\>\>
+
+#### Defined in
+
+[__mocks__/zustand.ts:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/__mocks__/zustand.ts#L9)
 
 ___
 
@@ -5672,6 +5772,20 @@ ___
 #### Defined in
 
 [src/common/services/auth/getUser.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/getUser.ts#L4)
+
+___
+
+### mockReactFlow
+
+▸ **mockReactFlow**(): `void`
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[__mocks__/ResizeObserver.ts:32](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/__mocks__/ResizeObserver.ts#L32)
 
 ___
 
@@ -6128,6 +6242,26 @@ node_modules/zustand/react.d.ts:11
 #### Defined in
 
 node_modules/zustand/react.d.ts:12
+
+___
+
+### useTranslation
+
+▸ **useTranslation**(): `Object`
+
+#### Returns
+
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `i18n` | { `changeLanguage`: () => `Promise`<`unknown`\>  } |
+| `i18n.changeLanguage` | () => `Promise`<`unknown`\> |
+| `t` | (`str`: `string`) => `string` |
+
+#### Defined in
+
+[__mocks__/react-i18next.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/__mocks__/react-i18next.ts#L3)
 
 ___
 
