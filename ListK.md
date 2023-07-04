@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:16](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L16)
+[src/common/core/QuestionnaireResults/ListK.ts:16](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L16)
 
 ## Properties
 
@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L6)
+[src/common/core/QuestionnaireResults/ListK.ts:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L6)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L10)
+[src/common/core/QuestionnaireResults/ListK.ts:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L10)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L4)
+[src/common/core/QuestionnaireResults/ListK.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L4)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L7)
+[src/common/core/QuestionnaireResults/ListK.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L7)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L3)
+[src/common/core/QuestionnaireResults/ListK.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L3)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L9)
+[src/common/core/QuestionnaireResults/ListK.ts:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L9)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:12](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L12)
+[src/common/core/QuestionnaireResults/ListK.ts:12](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L12)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L14)
+[src/common/core/QuestionnaireResults/ListK.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L14)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L13)
+[src/common/core/QuestionnaireResults/ListK.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L13)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L2)
+[src/common/core/QuestionnaireResults/ListK.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L2)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L11)
+[src/common/core/QuestionnaireResults/ListK.ts:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L11)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L5)
+[src/common/core/QuestionnaireResults/ListK.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L5)
 
 ___
 
@@ -160,4 +160,4 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ListK.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ListK.ts#L8)
+[src/common/core/QuestionnaireResults/ListK.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ListK.ts#L8)

@@ -112,7 +112,6 @@
 - [AdditionalLiteratureNode](../wiki/Exports#additionalliteraturenode)
 - [AuthProvider](../wiki/Exports#authprovider)
 - [BasicNode](../wiki/Exports#basicnode)
-- [CoursePage](../wiki/Exports#coursepage)
 - [DefaultAccordion](../wiki/Exports#defaultaccordion)
 - [DefaultAccordionDetails](../wiki/Exports#defaultaccordiondetails)
 - [DefaultAccordionSummary](../wiki/Exports#defaultaccordionsummary)
@@ -222,6 +221,7 @@
 ### Pages Functions
 
 - [App](../wiki/Exports#app)
+- [CoursePage](../wiki/Exports#coursepage)
 - [Login](../wiki/Exports#login)
 - [MainFrame](../wiki/Exports#mainframe)
 - [ProjectDescription](../wiki/Exports#projectdescription)
@@ -251,7 +251,7 @@
 
 #### Defined in
 
-[src/common/services/AuthContext/AuthContext.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/AuthContext/AuthContext.ts#L3)
+[src/common/services/AuthContext/AuthContext.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/AuthContext/AuthContext.ts#L3)
 
 ___
 
@@ -273,7 +273,7 @@ ___
 
 #### Defined in
 
-[src/common/core/Course/Course.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/Course/Course.ts#L1)
+[src/common/core/Course/Course.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/Course/Course.ts#L1)
 
 ___
 
@@ -289,7 +289,7 @@ ___
 
 #### Defined in
 
-[src/common/services/auth/redirectMoodleLogin.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/redirectMoodleLogin.tsx#L3)
+[src/common/services/auth/redirectMoodleLogin.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/redirectMoodleLogin.tsx#L3)
 
 ___
 
@@ -314,7 +314,7 @@ ___
 
 #### Defined in
 
-[src/common/core/LearningElement/LearningElement.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/LearningElement/LearningElement.ts#L3)
+[src/common/core/LearningElement/LearningElement.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/LearningElement/LearningElement.ts#L3)
 
 ___
 
@@ -339,7 +339,7 @@ ___
 
 #### Defined in
 
-[src/common/services/LearningPath/RequestResponse.d.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/LearningPath/RequestResponse.d.ts#L1)
+[src/common/services/LearningPath/RequestResponse.d.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/LearningPath/RequestResponse.d.ts#L1)
 
 ___
 
@@ -359,7 +359,7 @@ ___
 
 #### Defined in
 
-[src/common/core/LearningPath/LearningPath.ts:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/LearningPath/LearningPath.ts#L22)
+[src/common/core/LearningPath/LearningPath.ts:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/LearningPath/LearningPath.ts#L22)
 
 ___
 
@@ -379,7 +379,7 @@ ___
 
 #### Defined in
 
-[src/common/services/LearningPath/RequestResponse.d.ts:23](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/LearningPath/RequestResponse.d.ts#L23)
+[src/common/services/LearningPath/RequestResponse.d.ts:23](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/LearningPath/RequestResponse.d.ts#L23)
 
 ___
 
@@ -400,7 +400,7 @@ ___
 
 #### Defined in
 
-[src/common/core/LearningPathLearningElement/LearningPathLearningElement.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/LearningPathLearningElement/LearningPathLearningElement.ts#L3)
+[src/common/core/LearningPathLearningElement/LearningPathLearningElement.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/LearningPathLearningElement/LearningPathLearningElement.ts#L3)
 
 ___
 
@@ -424,7 +424,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/NodeTypes/LearningPathLearningElementNode/LearningPathLearningElementNode.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/NodeTypes/LearningPathLearningElementNode/LearningPathLearningElementNode.ts#L1)
+[src/components/Nodes/NodeTypes/LearningPathLearningElementNode/LearningPathLearningElementNode.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/NodeTypes/LearningPathLearningElementNode/LearningPathLearningElementNode.ts#L1)
 
 ___
 
@@ -442,7 +442,7 @@ ___
 
 #### Defined in
 
-[src/common/services/LearningPath/RequestResponse.d.ts:31](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/LearningPath/RequestResponse.d.ts#L31)
+[src/common/services/LearningPath/RequestResponse.d.ts:31](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/LearningPath/RequestResponse.d.ts#L31)
 
 ___
 
@@ -474,7 +474,7 @@ The learning path for the given user, course and topic
 
 #### Defined in
 
-[src/common/core/LearningPath/LearningPath.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/LearningPath/LearningPath.ts#L14)
+[src/common/core/LearningPath/LearningPath.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/LearningPath/LearningPath.ts#L14)
 
 ___
 
@@ -494,7 +494,7 @@ ___
 
 #### Defined in
 
-[src/common/core/LearningPathTopic/LearningPathTopic.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/LearningPathTopic/LearningPathTopic.ts#L1)
+[src/common/core/LearningPathTopic/LearningPathTopic.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/LearningPathTopic/LearningPathTopic.ts#L1)
 
 ___
 
@@ -515,7 +515,7 @@ Local navigation component props.
 
 #### Defined in
 
-[src/components/LocalNav/LocalNav.tsx:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LocalNav/LocalNav.tsx#L26)
+[src/components/LocalNav/LocalNav.tsx:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LocalNav/LocalNav.tsx#L26)
 
 ___
 
@@ -537,7 +537,7 @@ ___
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.hooks.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LoginForm/LoginForm.hooks.tsx#L8)
+[src/components/LoginForm/LoginForm.hooks.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LoginForm/LoginForm.hooks.tsx#L8)
 
 ___
 
@@ -587,7 +587,7 @@ The hook to be used for the form logic.
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.tsx:33](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LoginForm/LoginForm.tsx#L33)
+[src/components/LoginForm/LoginForm.tsx:33](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LoginForm/LoginForm.tsx#L33)
 
 ___
 
@@ -604,7 +604,7 @@ ___
 
 #### Defined in
 
-[src/pages/Login/Login.hooks.tsx:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/Login/Login.hooks.tsx#L6)
+[src/pages/Login/Login.hooks.tsx:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Login/Login.hooks.tsx#L6)
 
 ___
 
@@ -621,7 +621,7 @@ ___
 
 #### Defined in
 
-[src/pages/Login/Login.hooks.tsx:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/Login/Login.hooks.tsx#L11)
+[src/pages/Login/Login.hooks.tsx:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Login/Login.hooks.tsx#L11)
 
 ___
 
@@ -637,7 +637,7 @@ ___
 
 #### Defined in
 
-[src/common/services/auth/postLogin.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/postLogin.tsx#L3)
+[src/common/services/auth/postLogin.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/postLogin.tsx#L3)
 
 ___
 
@@ -658,7 +658,7 @@ Local navigation component props.
 
 #### Defined in
 
-[src/components/MenuBar/MenuBar.tsx:39](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/MenuBar/MenuBar.tsx#L39)
+[src/components/MenuBar/MenuBar.tsx:39](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/MenuBar/MenuBar.tsx#L39)
 
 ___
 
@@ -675,7 +675,7 @@ ___
 
 #### Defined in
 
-[src/common/store/Zustand/NodeStore.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Zustand/NodeStore.ts#L4)
+[src/common/store/Zustand/NodeStore.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Zustand/NodeStore.ts#L4)
 
 ___
 
@@ -696,7 +696,7 @@ ___
 
 #### Defined in
 
-[src/common/services/LearningPath/RequestResponse.d.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/LearningPath/RequestResponse.d.ts#L14)
+[src/common/services/LearningPath/RequestResponse.d.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/LearningPath/RequestResponse.d.ts#L14)
 
 ___
 
@@ -706,7 +706,7 @@ ___
 
 #### Defined in
 
-[src/common/store/Zustand/Store.ts:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Zustand/Store.ts#L11)
+[src/common/store/Zustand/Store.ts:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Zustand/Store.ts#L11)
 
 ___
 
@@ -761,7 +761,7 @@ The function that realizes the typewriter effect.
 
 #### Defined in
 
-[src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx:24](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx#L24)
+[src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx:24](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx#L24)
 
 ___
 
@@ -816,7 +816,7 @@ The function that realizes the typewriter effect.
 
 #### Defined in
 
-[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx:24](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx#L24)
+[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx:24](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx#L24)
 
 ___
 
@@ -858,7 +858,7 @@ If you expect a json from the response, this is the json of the response
 
 #### Defined in
 
-[src/common/services/RequestResponse.ts:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/RequestResponse.ts#L10)
+[src/common/services/RequestResponse.ts:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/RequestResponse.ts#L10)
 
 ___
 
@@ -884,7 +884,7 @@ The info severity of a snackbar.
 
 #### Defined in
 
-[src/components/SnackbarMessage/SnackbarMessage.tsx:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/SnackbarMessage/SnackbarMessage.tsx#L14)
+[src/components/SnackbarMessage/SnackbarMessage.tsx:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/SnackbarMessage/SnackbarMessage.tsx#L14)
 
 ___
 
@@ -934,7 +934,7 @@ The function to remove a single snackbar.
 
 #### Defined in
 
-[src/common/services/SnackbarContext/SnackbarContext.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/SnackbarContext/SnackbarContext.ts#L14)
+[src/common/services/SnackbarContext/SnackbarContext.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/SnackbarContext/SnackbarContext.ts#L14)
 
 ___
 
@@ -964,7 +964,7 @@ The severity type of a snackbar.
 
 #### Defined in
 
-[src/components/SnackbarMessage/SnackbarMessage.tsx:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/SnackbarMessage/SnackbarMessage.tsx#L22)
+[src/components/SnackbarMessage/SnackbarMessage.tsx:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/SnackbarMessage/SnackbarMessage.tsx#L22)
 
 ___
 
@@ -999,7 +999,7 @@ The duration of the transition.
 
 #### Defined in
 
-[src/components/SnackbarTransition/SnackbarTransition.tsx:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/SnackbarTransition/SnackbarTransition.tsx#L11)
+[src/components/SnackbarTransition/SnackbarTransition.tsx:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/SnackbarTransition/SnackbarTransition.tsx#L11)
 
 ___
 
@@ -1009,7 +1009,7 @@ ___
 
 #### Defined in
 
-[src/common/store/Zustand/Store.ts:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Zustand/Store.ts#L10)
+[src/common/store/Zustand/Store.ts:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Zustand/Store.ts#L10)
 
 ___
 
@@ -1029,7 +1029,7 @@ ___
 
 #### Defined in
 
-[src/common/core/StudentLearningElement/StudentLearningElement.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/StudentLearningElement/StudentLearningElement.ts#L1)
+[src/common/core/StudentLearningElement/StudentLearningElement.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/StudentLearningElement/StudentLearningElement.ts#L1)
 
 ___
 
@@ -1061,7 +1061,7 @@ ___
 
 #### Defined in
 
-[src/common/services/topic/RequestResponse.d.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/topic/RequestResponse.d.ts#L1)
+[src/common/services/topic/RequestResponse.d.ts:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/topic/RequestResponse.d.ts#L1)
 
 ___
 
@@ -1079,7 +1079,7 @@ ___
 
 #### Defined in
 
-[src/common/services/topic/RequestResponse.d.ts:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/topic/RequestResponse.d.ts#L26)
+[src/common/services/topic/RequestResponse.d.ts:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/topic/RequestResponse.d.ts#L26)
 
 ___
 
@@ -1095,7 +1095,7 @@ ___
 
 #### Defined in
 
-[src/common/services/topic/RequestResponse.d.ts:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/topic/RequestResponse.d.ts#L22)
+[src/common/services/topic/RequestResponse.d.ts:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/topic/RequestResponse.d.ts#L22)
 
 ___
 
@@ -1117,7 +1117,7 @@ ___
 
 #### Defined in
 
-[src/common/core/User/User.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/User/User.ts#L8)
+[src/common/core/User/User.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/User/User.ts#L8)
 
 ___
 
@@ -1133,7 +1133,7 @@ ___
 
 #### Defined in
 
-[src/common/services/auth/postLogin.tsx:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/postLogin.tsx#L7)
+[src/common/services/auth/postLogin.tsx:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/postLogin.tsx#L7)
 
 ___
 
@@ -1150,7 +1150,7 @@ ___
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.hooks.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LoginForm/LoginForm.hooks.tsx#L3)
+[src/components/LoginForm/LoginForm.hooks.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LoginForm/LoginForm.hooks.tsx#L3)
 
 ___
 
@@ -1175,7 +1175,7 @@ The default value for the header state.
 
 #### Defined in
 
-[src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx#L8)
+[src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx#L8)
 
 ___
 
@@ -1200,7 +1200,7 @@ The default value for the header state.
 
 #### Defined in
 
-[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx#L8)
+[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx#L8)
 
 ## Properties
 
@@ -1524,7 +1524,7 @@ The default value for the header state.
 
 #### Defined in
 
-[src/shared/translation/translationEnglish.json:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/translation/translationEnglish.json#L1)
+[src/shared/translation/translationEnglish.json:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/translation/translationEnglish.json#L1)
 
 ___
 
@@ -1847,7 +1847,7 @@ ___
 
 #### Defined in
 
-[src/shared/translation/translationGerman.json:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/translation/translationGerman.json#L1)
+[src/shared/translation/translationGerman.json:1](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/translation/translationGerman.json#L1)
 
 ## Other Variables
 
@@ -1857,7 +1857,7 @@ ___
 
 #### Defined in
 
-[src/common/services/AuthContext/AuthContext.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/AuthContext/AuthContext.ts#L8)
+[src/common/services/AuthContext/AuthContext.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/AuthContext/AuthContext.ts#L8)
 
 ___
 
@@ -1867,7 +1867,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:39](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L39)
+[src/common/utils/Theme/HaskiTheme.ts:39](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L39)
 
 ___
 
@@ -1877,7 +1877,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:31](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L31)
+[src/common/utils/Theme/Theme.ts:31](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L31)
 
 ___
 
@@ -1895,7 +1895,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:257](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L257)
+[src/common/utils/Theme/HaskiTheme.ts:257](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L257)
 
 ___
 
@@ -1913,7 +1913,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:175](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L175)
+[src/common/utils/Theme/Theme.ts:175](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L175)
 
 ___
 
@@ -1933,7 +1933,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:262](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L262)
+[src/common/utils/Theme/HaskiTheme.ts:262](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L262)
 
 ___
 
@@ -1953,7 +1953,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:180](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L180)
+[src/common/utils/Theme/Theme.ts:180](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L180)
 
 ___
 
@@ -1974,7 +1974,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L4)
+[src/common/utils/Theme/HaskiTheme.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L4)
 
 ___
 
@@ -1995,7 +1995,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L2)
+[src/common/utils/Theme/Theme.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L2)
 
 ___
 
@@ -2021,7 +2021,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:20](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L20)
+[src/common/utils/Theme/HaskiTheme.ts:20](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L20)
 
 ___
 
@@ -2045,7 +2045,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:17](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L17)
+[src/common/utils/Theme/Theme.ts:17](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L17)
 
 ___
 
@@ -2062,7 +2062,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:15](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L15)
+[src/common/utils/Theme/HaskiTheme.ts:15](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L15)
 
 ___
 
@@ -2079,7 +2079,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L13)
+[src/common/utils/Theme/Theme.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L13)
 
 ___
 
@@ -2108,7 +2108,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:217](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L217)
+[src/common/utils/Theme/HaskiTheme.ts:217](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L217)
 
 ___
 
@@ -2137,7 +2137,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:135](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L135)
+[src/common/utils/Theme/Theme.ts:135](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L135)
 
 ___
 
@@ -2166,7 +2166,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:233](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L233)
+[src/common/utils/Theme/HaskiTheme.ts:233](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L233)
 
 ___
 
@@ -2195,7 +2195,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:151](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L151)
+[src/common/utils/Theme/Theme.ts:151](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L151)
 
 ___
 
@@ -2224,7 +2224,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:250](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L250)
+[src/common/utils/Theme/HaskiTheme.ts:250](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L250)
 
 ___
 
@@ -2243,7 +2243,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:168](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L168)
+[src/common/utils/Theme/Theme.ts:168](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L168)
 
 ___
 
@@ -2253,7 +2253,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/NodeTypes/NodeTypes.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/NodeTypes/NodeTypes.ts#L13)
+[src/components/Nodes/NodeTypes/NodeTypes.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/NodeTypes/NodeTypes.ts#L13)
 
 ___
 
@@ -2278,7 +2278,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/HaskiTheme.ts:204](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/HaskiTheme.ts#L204)
+[src/common/utils/Theme/HaskiTheme.ts:204](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/HaskiTheme.ts#L204)
 
 ___
 
@@ -2303,7 +2303,7 @@ ___
 
 #### Defined in
 
-[src/common/utils/Theme/Theme.ts:122](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Theme/Theme.ts#L122)
+[src/common/utils/Theme/Theme.ts:122](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Theme/Theme.ts#L122)
 
 ___
 
@@ -2318,7 +2318,7 @@ It can be used in different components to show snackbar messages.
 
 #### Defined in
 
-[src/common/services/SnackbarContext/SnackbarContext.ts:30](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/SnackbarContext/SnackbarContext.ts#L30)
+[src/common/services/SnackbarContext/SnackbarContext.ts:30](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/SnackbarContext/SnackbarContext.ts#L30)
 
 ## Components Functions
 
@@ -2338,7 +2338,7 @@ It contains the breadcrumbs of the application and is used in the main frame. *
 
 #### Defined in
 
-[src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx:18](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx#L18)
+[src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx:18](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/BreadcrumbsContainer/BreadcrumbsContainer.tsx#L18)
 
 ___
 
@@ -2359,7 +2359,7 @@ It contains legal information and links to the imprint and privacy policy.
 
 #### Defined in
 
-[src/components/Footer/Footer.tsx:21](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Footer/Footer.tsx#L21)
+[src/components/Footer/Footer.tsx:21](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Footer/Footer.tsx#L21)
 
 ___
 
@@ -2383,7 +2383,7 @@ Local navigation component for the main frame.
 
 #### Defined in
 
-[src/components/LocalNav/LocalNav.tsx:37](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LocalNav/LocalNav.tsx#L37)
+[src/components/LocalNav/LocalNav.tsx:37](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LocalNav/LocalNav.tsx#L37)
 
 ___
 
@@ -2410,7 +2410,7 @@ in LoginFormProps.useLoginForm or LoginFormProps.onSubmit and LoginFormProps.onV
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.tsx:51](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LoginForm/LoginForm.tsx#L51)
+[src/components/LoginForm/LoginForm.tsx:51](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LoginForm/LoginForm.tsx#L51)
 
 ___
 
@@ -2438,7 +2438,7 @@ It does not contain any logic yet, since the data is not yet available.
 
 #### Defined in
 
-[src/components/MenuBar/MenuBar.tsx:53](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/MenuBar/MenuBar.tsx#L53)
+[src/components/MenuBar/MenuBar.tsx:53](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/MenuBar/MenuBar.tsx#L53)
 
 ___
 
@@ -2464,7 +2464,7 @@ ProjectDescriptionCard can be used as a standalone component on a page.
 
 #### Defined in
 
-[src/components/ProjectDescriptionCard/ProjectDescriptionCard.tsx:36](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionCard/ProjectDescriptionCard.tsx#L36)
+[src/components/ProjectDescriptionCard/ProjectDescriptionCard.tsx:36](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionCard/ProjectDescriptionCard.tsx#L36)
 
 ___
 
@@ -2483,7 +2483,7 @@ The content component of the project description.
 
 #### Defined in
 
-[src/components/ProjectDescriptionContent/ProjectDescriptionContent.tsx:16](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionContent/ProjectDescriptionContent.tsx#L16)
+[src/components/ProjectDescriptionContent/ProjectDescriptionContent.tsx:16](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionContent/ProjectDescriptionContent.tsx#L16)
 
 ___
 
@@ -2509,7 +2509,7 @@ ProjectDescriptionCard can be used as a standalone component on a page.
 
 #### Defined in
 
-[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.tsx:39](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.tsx#L39)
+[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.tsx:39](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.tsx#L39)
 
 ___
 
@@ -2528,7 +2528,7 @@ It can't be used as a standalone component and must be somewhere beneath the sna
 
 #### Defined in
 
-[src/components/SnackbarContainer/SnackbarContainer.tsx:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/SnackbarContainer/SnackbarContainer.tsx#L13)
+[src/components/SnackbarContainer/SnackbarContainer.tsx:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/SnackbarContainer/SnackbarContainer.tsx#L13)
 
 ___
 
@@ -2553,7 +2553,7 @@ It can't be used as a standalone component and needs to be placed inside a snack
 
 #### Defined in
 
-[src/components/SnackbarMessage/SnackbarMessage.tsx:35](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/SnackbarMessage/SnackbarMessage.tsx#L35)
+[src/components/SnackbarMessage/SnackbarMessage.tsx:35](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/SnackbarMessage/SnackbarMessage.tsx#L35)
 
 ___
 
@@ -2578,7 +2578,7 @@ It can be used as a standalone component on a page.
 
 #### Defined in
 
-[src/components/SnackbarTransition/SnackbarTransition.tsx:25](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/SnackbarTransition/SnackbarTransition.tsx#L25)
+[src/components/SnackbarTransition/SnackbarTransition.tsx:25](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/SnackbarTransition/SnackbarTransition.tsx#L25)
 
 ___
 
@@ -2600,7 +2600,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/AdditionalLiteratureNode/AdditionalLiteratureNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/AdditionalLiteratureNode/AdditionalLiteratureNode.tsx#L8)
+[src/components/Nodes/AdditionalLiteratureNode/AdditionalLiteratureNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/AdditionalLiteratureNode/AdditionalLiteratureNode.tsx#L8)
 
 ___
 
@@ -2620,7 +2620,7 @@ ___
 
 #### Defined in
 
-[src/common/services/AuthProvider/AuthProvider.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/AuthProvider/AuthProvider.tsx#L9)
+[src/common/services/AuthProvider/AuthProvider.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/AuthProvider/AuthProvider.tsx#L9)
 
 ___
 
@@ -2640,21 +2640,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/BasicNode/BasicNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/BasicNode/BasicNode.tsx#L8)
-
-___
-
-### CoursePage
-
-▸ **CoursePage**(): `Element`
-
-#### Returns
-
-`Element`
-
-#### Defined in
-
-[src/pages/CoursePage/CoursePage.tsx:11](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/CoursePage/CoursePage.tsx#L11)
+[src/components/Nodes/BasicNode/BasicNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/BasicNode/BasicNode.tsx#L8)
 
 ___
 
@@ -4814,7 +4800,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/ExampleNode/ExampleNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/ExampleNode/ExampleNode.tsx#L8)
+[src/components/Nodes/ExampleNode/ExampleNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/ExampleNode/ExampleNode.tsx#L8)
 
 ___
 
@@ -4834,7 +4820,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/ExerciseNode/ExerciseNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/ExerciseNode/ExerciseNode.tsx#L8)
+[src/components/Nodes/ExerciseNode/ExerciseNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/ExerciseNode/ExerciseNode.tsx#L8)
 
 ___
 
@@ -4854,7 +4840,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/ExplanationNode/ExplanationNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/ExplanationNode/ExplanationNode.tsx#L8)
+[src/components/Nodes/ExplanationNode/ExplanationNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/ExplanationNode/ExplanationNode.tsx#L8)
 
 ___
 
@@ -4890,7 +4876,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphILS.tsx:44](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/GraphILS.tsx#L44)
+[src/components/Questionnaire/GraphILS.tsx:44](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/GraphILS.tsx#L44)
 
 ___
 
@@ -4904,7 +4890,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphListK.tsx:319](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/GraphListK.tsx#L319)
+[src/components/Questionnaire/GraphListK.tsx:319](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/GraphListK.tsx#L319)
 
 ___
 
@@ -4918,7 +4904,7 @@ ___
 
 #### Defined in
 
-[src/pages/Home/Home.tsx:15](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/Home/Home.tsx#L15)
+[src/pages/Home/Home.tsx:15](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Home/Home.tsx#L15)
 
 ___
 
@@ -4940,7 +4926,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:70](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableILS.tsx#L70)
+[src/components/Questionnaire/TableILS.tsx:70](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableILS.tsx#L70)
 
 ___
 
@@ -4962,7 +4948,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:28](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableILS.tsx#L28)
+[src/components/Questionnaire/TableILS.tsx:28](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableILS.tsx#L28)
 
 ___
 
@@ -4976,7 +4962,7 @@ ___
 
 #### Defined in
 
-[src/pages/Imprint/Imprint.tsx:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/Imprint/Imprint.tsx#L4)
+[src/pages/Imprint/Imprint.tsx:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Imprint/Imprint.tsx#L4)
 
 ___
 
@@ -4990,7 +4976,7 @@ ___
 
 #### Defined in
 
-[src/pages/PageNotFound/PageNotFound.tsx:116](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/PageNotFound/PageNotFound.tsx#L116)
+[src/pages/PageNotFound/PageNotFound.tsx:116](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/PageNotFound/PageNotFound.tsx#L116)
 
 ___
 
@@ -5004,7 +4990,7 @@ ___
 
 #### Defined in
 
-[src/pages/PrivacyPolicy/PrivacyPolicy.tsx:12](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/PrivacyPolicy/PrivacyPolicy.tsx#L12)
+[src/pages/PrivacyPolicy/PrivacyPolicy.tsx:12](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/PrivacyPolicy/PrivacyPolicy.tsx#L12)
 
 ___
 
@@ -5018,7 +5004,7 @@ ___
 
 #### Defined in
 
-[src/pages/ProjectInformation/ProjectInformation.tsx:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/ProjectInformation/ProjectInformation.tsx#L6)
+[src/pages/ProjectInformation/ProjectInformation.tsx:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/ProjectInformation/ProjectInformation.tsx#L6)
 
 ___
 
@@ -5038,7 +5024,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
+[src/components/Questionnaire/QuestionnaireResultsModal.tsx:46](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/QuestionnaireResultsModal.tsx#L46)
 
 ___
 
@@ -5058,7 +5044,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
+[src/components/Questionnaire/ResultDescriptionILS.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/ResultDescriptionILS.tsx#L9)
 
 ___
 
@@ -5072,7 +5058,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/ResultDescriptionListK.tsx:229](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/ResultDescriptionListK.tsx#L229)
+[src/components/Questionnaire/ResultDescriptionListK.tsx:229](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/ResultDescriptionListK.tsx#L229)
 
 ___
 
@@ -5092,7 +5078,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/SelfAssessmentNode/SelfAssessmentNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/SelfAssessmentNode/SelfAssessmentNode.tsx#L8)
+[src/components/Nodes/SelfAssessmentNode/SelfAssessmentNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/SelfAssessmentNode/SelfAssessmentNode.tsx#L8)
 
 ___
 
@@ -5112,7 +5098,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/ShortTextualIntroductionNode/ShortTextualIntroductionNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/ShortTextualIntroductionNode/ShortTextualIntroductionNode.tsx#L8)
+[src/components/Nodes/ShortTextualIntroductionNode/ShortTextualIntroductionNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/ShortTextualIntroductionNode/ShortTextualIntroductionNode.tsx#L8)
 
 ___
 
@@ -5195,7 +5181,7 @@ ___
 
 #### Defined in
 
-[src/components/Nodes/SummaryNode/SummaryNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Nodes/SummaryNode/SummaryNode.tsx#L8)
+[src/components/Nodes/SummaryNode/SummaryNode.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Nodes/SummaryNode/SummaryNode.tsx#L8)
 
 ___
 
@@ -5209,7 +5195,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:115](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableILS.tsx#L115)
+[src/components/Questionnaire/TableILS.tsx:115](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableILS.tsx#L115)
 
 ___
 
@@ -5223,7 +5209,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableListK.tsx:124](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableListK.tsx#L124)
+[src/components/Questionnaire/TableListK.tsx:124](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableListK.tsx#L124)
 
 ___
 
@@ -5237,7 +5223,7 @@ ___
 
 #### Defined in
 
-[src/components/Text/Text.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Text/Text.tsx#L3)
+[src/components/Text/Text.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Text/Text.tsx#L3)
 
 ___
 
@@ -5251,7 +5237,7 @@ ___
 
 #### Defined in
 
-[src/pages/ThemePresentation/ThemePresentation.tsx:51](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/ThemePresentation/ThemePresentation.tsx#L51)
+[src/pages/ThemePresentation/ThemePresentation.tsx:51](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/ThemePresentation/ThemePresentation.tsx#L51)
 
 ___
 
@@ -5271,7 +5257,7 @@ ___
 
 #### Defined in
 
-[src/pages/Topic/Topic.tsx:167](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/Topic/Topic.tsx#L167)
+[src/pages/Topic/Topic.tsx:167](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Topic/Topic.tsx#L167)
 
 ___
 
@@ -5469,7 +5455,7 @@ ___
 
 #### Defined in
 
-[src/common/services/topic/getCourseTopics.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/topic/getCourseTopics.tsx#L3)
+[src/common/services/topic/getCourseTopics.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/topic/getCourseTopics.tsx#L3)
 
 ___
 
@@ -5491,7 +5477,7 @@ ___
 
 #### Defined in
 
-[src/common/services/Courses/getCourses.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/Courses/getCourses.ts#L4)
+[src/common/services/Courses/getCourses.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/Courses/getCourses.ts#L4)
 
 ___
 
@@ -5526,7 +5512,7 @@ The data of type T of the response
 
 #### Defined in
 
-[src/common/services/RequestResponse.ts:58](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/RequestResponse.ts#L58)
+[src/common/services/RequestResponse.ts:58](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/RequestResponse.ts#L58)
 
 ___
 
@@ -5549,7 +5535,7 @@ ___
 
 #### Defined in
 
-[src/common/services/LearningPath/getElementLearningPath.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/LearningPath/getElementLearningPath.tsx#L3)
+[src/common/services/LearningPath/getElementLearningPath.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/LearningPath/getElementLearningPath.tsx#L3)
 
 ___
 
@@ -5563,7 +5549,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:21](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableILS.tsx#L21)
+[src/components/Questionnaire/TableILS.tsx:21](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableILS.tsx#L21)
 
 ___
 
@@ -5591,7 +5577,7 @@ The learning path for the given user, course and topic
 
 #### Defined in
 
-[src/common/core/LearningPath/LearningPath.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/LearningPath/LearningPath.ts#L14)
+[src/common/core/LearningPath/LearningPath.ts:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/LearningPath/LearningPath.ts#L14)
 
 ___
 
@@ -5605,7 +5591,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableListK.tsx:60](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableListK.tsx#L60)
+[src/components/Questionnaire/TableListK.tsx:60](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableListK.tsx#L60)
 
 ___
 
@@ -5627,7 +5613,7 @@ The response of the request.
 
 #### Defined in
 
-[src/common/services/auth/getLogout.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/getLogout.tsx#L9)
+[src/common/services/auth/getLogout.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/getLogout.tsx#L9)
 
 ___
 
@@ -5651,7 +5637,7 @@ ___
 
 #### Defined in
 
-[src/components/LocalNav/LocalNav.hooks.tsx:2490](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LocalNav/LocalNav.hooks.tsx#L2490)
+[src/components/LocalNav/LocalNav.hooks.tsx:2490](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LocalNav/LocalNav.hooks.tsx#L2490)
 
 ___
 
@@ -5671,7 +5657,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableListK.tsx:27](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableListK.tsx#L27)
+[src/components/Questionnaire/TableListK.tsx:27](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableListK.tsx#L27)
 
 ___
 
@@ -5685,7 +5671,7 @@ ___
 
 #### Defined in
 
-[src/common/services/auth/getUser.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/getUser.ts#L4)
+[src/common/services/auth/getUser.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/getUser.ts#L4)
 
 ___
 
@@ -5705,7 +5691,7 @@ ___
 
 #### Defined in
 
-[src/common/services/auth/postLogin.tsx:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/postLogin.tsx#L10)
+[src/common/services/auth/postLogin.tsx:10](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/postLogin.tsx#L10)
 
 ___
 
@@ -5719,7 +5705,7 @@ ___
 
 #### Defined in
 
-[src/common/services/auth/postLoginCredentials.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/postLoginCredentials.tsx#L3)
+[src/common/services/auth/postLoginCredentials.tsx:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/postLoginCredentials.tsx#L3)
 
 ___
 
@@ -5741,7 +5727,7 @@ Expects a 200 response. If the response is not 200, an error is thrown.
 
 #### Defined in
 
-[src/common/services/auth/redirectMoodleLogin.tsx:12](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/auth/redirectMoodleLogin.tsx#L12)
+[src/common/services/auth/redirectMoodleLogin.tsx:12](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/auth/redirectMoodleLogin.tsx#L12)
 
 ___
 
@@ -5763,7 +5749,7 @@ Reports the webvitals from library
 
 #### Defined in
 
-[src/common/utils/Webvitals/Webvitals.ts:23](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Webvitals/Webvitals.ts#L23)
+[src/common/utils/Webvitals/Webvitals.ts:23](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Webvitals/Webvitals.ts#L23)
 
 ___
 
@@ -5785,7 +5771,7 @@ Sends statistics to backend enpoint to track vitals of website like responsivene
 
 #### Defined in
 
-[src/common/utils/Webvitals/Webvitals.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/utils/Webvitals/Webvitals.ts#L8)
+[src/common/utils/Webvitals/Webvitals.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/utils/Webvitals/Webvitals.ts#L8)
 
 ___
 
@@ -5808,7 +5794,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableILS.tsx:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableILS.tsx#L14)
+[src/components/Questionnaire/TableILS.tsx:14](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableILS.tsx#L14)
 
 ___
 
@@ -5840,7 +5826,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/TableListK.tsx:30](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/TableListK.tsx#L30)
+[src/components/Questionnaire/TableListK.tsx:30](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/TableListK.tsx#L30)
 
 ___
 
@@ -5854,7 +5840,7 @@ ___
 
 #### Defined in
 
-[src/common/services/AuthProvider/AuthProvider.hooks.tsx:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/AuthProvider/AuthProvider.hooks.tsx#L6)
+[src/common/services/AuthProvider/AuthProvider.hooks.tsx:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/AuthProvider/AuthProvider.hooks.tsx#L6)
 
 ___
 
@@ -5905,7 +5891,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphILS.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/GraphILS.tsx#L8)
+[src/components/Questionnaire/GraphILS.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/GraphILS.tsx#L8)
 
 ___
 
@@ -5924,7 +5910,7 @@ ___
 
 #### Defined in
 
-[src/components/Questionnaire/GraphListK.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/Questionnaire/GraphListK.tsx#L8)
+[src/components/Questionnaire/GraphListK.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/Questionnaire/GraphListK.tsx#L8)
 
 ___
 
@@ -5944,7 +5930,7 @@ ___
 
 #### Defined in
 
-[src/components/LocalNav/LocalNav.hooks.tsx:2506](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LocalNav/LocalNav.hooks.tsx#L2506)
+[src/components/LocalNav/LocalNav.hooks.tsx:2506](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LocalNav/LocalNav.hooks.tsx#L2506)
 
 ___
 
@@ -5973,7 +5959,7 @@ If no nonce is passed the user is redirected to the login page without a nonce.
 
 #### Defined in
 
-[src/pages/Login/Login.hooks.tsx:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/Login/Login.hooks.tsx#L26)
+[src/pages/Login/Login.hooks.tsx:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Login/Login.hooks.tsx#L26)
 
 ___
 
@@ -5998,7 +5984,7 @@ provides functions to validate and submit the form.
 
 #### Defined in
 
-[src/components/LoginForm/LoginForm.hooks.tsx:24](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/LoginForm/LoginForm.hooks.tsx#L24)
+[src/components/LoginForm/LoginForm.hooks.tsx:24](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/LoginForm/LoginForm.hooks.tsx#L24)
 
 ___
 
@@ -6017,7 +6003,7 @@ and false otherwise.
 
 #### Defined in
 
-[src/common/services/connection/useNetworkStatus.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/connection/useNetworkStatus.tsx#L8)
+[src/common/services/connection/useNetworkStatus.tsx:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/connection/useNetworkStatus.tsx#L8)
 
 ___
 
@@ -6079,7 +6065,7 @@ Handles states and provides functions to animate the body and header texts.
 
 #### Defined in
 
-[src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx:41](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx#L41)
+[src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx:41](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionCard/ProjectDescriptionCard.hooks.tsx#L41)
 
 ___
 
@@ -6104,7 +6090,7 @@ Handles states and provides functions to animate the body and header texts.
 
 #### Defined in
 
-[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx:41](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx#L41)
+[src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx:41](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/components/ProjectDescriptionStepper/ProjectDescriptionStepper.hooks.tsx#L41)
 
 ___
 
@@ -6165,7 +6151,25 @@ The Theme is injected here. Additionally, the AuthProvider is used to provide th
 
 #### Defined in
 
-[src/pages/App/App.tsx:29](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/App/App.tsx#L29)
+[src/pages/App/App.tsx:29](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/App/App.tsx#L29)
+
+___
+
+### CoursePage
+
+▸ **CoursePage**(): `Element`
+
+The CoursePage component presents an overview of the course.
+
+#### Returns
+
+`Element`
+
+- The CoursePage component.
+
+#### Defined in
+
+[src/pages/CoursePage/CoursePage.tsx:16](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/CoursePage/CoursePage.tsx#L16)
 
 ___
 
@@ -6195,7 +6199,7 @@ This is done in the useLogin hook.
 
 #### Defined in
 
-[src/pages/Login/Login.tsx:29](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/Login/Login.tsx#L29)
+[src/pages/Login/Login.tsx:29](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/Login/Login.tsx#L29)
 
 ___
 
@@ -6219,7 +6223,7 @@ Help, Global settings and User settings are also included in the menu bar.
 
 #### Defined in
 
-[src/pages/MainFrame/MainFrame.tsx:21](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/MainFrame/MainFrame.tsx#L21)
+[src/pages/MainFrame/MainFrame.tsx:21](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/MainFrame/MainFrame.tsx#L21)
 
 ___
 
@@ -6237,7 +6241,7 @@ ProjectDescription presents a page with a description of the project. It uses th
 
 #### Defined in
 
-[src/pages/ProjectDescription/ProjectDescription.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/pages/ProjectDescription/ProjectDescription.tsx#L9)
+[src/pages/ProjectDescription/ProjectDescription.tsx:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/pages/ProjectDescription/ProjectDescription.tsx#L9)
 
 ___
 
@@ -6264,7 +6268,7 @@ It can be used as a component by wrapping the application to provide snackbars o
 
 #### Defined in
 
-[src/common/services/SnackbarProvider/SnackbarProvider.tsx:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/SnackbarProvider/SnackbarProvider.tsx#L22)
+[src/common/services/SnackbarProvider/SnackbarProvider.tsx:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/SnackbarProvider/SnackbarProvider.tsx#L22)
 
 ___
 
@@ -6283,7 +6287,7 @@ It can be used to inject the snackbar logic into a provider.
 
 #### Defined in
 
-[src/common/services/SnackbarProvider/SnackbarProvider.hooks.tsx:30](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/services/SnackbarProvider/SnackbarProvider.hooks.tsx#L30)
+[src/common/services/SnackbarProvider/SnackbarProvider.hooks.tsx:30](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/services/SnackbarProvider/SnackbarProvider.hooks.tsx#L30)
 
 ___
 
@@ -6301,4 +6305,4 @@ This function is used to log all the messages in the console and also store them
 
 #### Defined in
 
-[src/shared/logBuffer.config.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/logBuffer.config.ts#L8)
+[src/shared/logBuffer.config.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/logBuffer.config.ts#L8)

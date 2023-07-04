@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/common/store/Slices/CourseSlice.ts:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Slices/CourseSlice.ts#L6)
+[src/common/store/Slices/CourseSlice.ts:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Slices/CourseSlice.ts#L6)
 
 ___
 
@@ -39,4 +39,4 @@ ___
 
 #### Defined in
 
-[src/common/store/Slices/CourseSlice.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Slices/CourseSlice.ts#L7)
+[src/common/store/Slices/CourseSlice.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Slices/CourseSlice.ts#L7)

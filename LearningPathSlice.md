@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/common/store/Slices/LearningPathSlice.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Slices/LearningPathSlice.ts#L7)
+[src/common/store/Slices/LearningPathSlice.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Slices/LearningPathSlice.ts#L7)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/common/store/Slices/LearningPathSlice.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Slices/LearningPathSlice.ts#L8)
+[src/common/store/Slices/LearningPathSlice.ts:8](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Slices/LearningPathSlice.ts#L8)

@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L5)
+[src/shared/RingBuffer.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L5)
 
 ## Properties
 
@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L2)
+[src/shared/RingBuffer.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L2)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L3)
+[src/shared/RingBuffer.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L3)
 
 ## Methods
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L13)
+[src/shared/RingBuffer.ts:13](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L13)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:18](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L18)
+[src/shared/RingBuffer.ts:18](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L18)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:31](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L31)
+[src/shared/RingBuffer.ts:31](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L31)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L26)
+[src/shared/RingBuffer.ts:26](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L26)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L9)
+[src/shared/RingBuffer.ts:9](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L9)
 
 ___
 
@@ -162,4 +162,4 @@ ___
 
 #### Defined in
 
-[src/shared/RingBuffer.ts:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/shared/RingBuffer.ts#L22)
+[src/shared/RingBuffer.ts:22](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/shared/RingBuffer.ts#L22)

@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ILS.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ILS.ts#L7)
+[src/common/core/QuestionnaireResults/ILS.ts:7](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ILS.ts#L7)
 
 ## Properties
 
@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ILS.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ILS.ts#L5)
+[src/common/core/QuestionnaireResults/ILS.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ILS.ts#L5)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ILS.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ILS.ts#L2)
+[src/common/core/QuestionnaireResults/ILS.ts:2](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ILS.ts#L2)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ILS.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ILS.ts#L4)
+[src/common/core/QuestionnaireResults/ILS.ts:4](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ILS.ts#L4)
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[src/common/core/QuestionnaireResults/ILS.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/core/QuestionnaireResults/ILS.ts#L3)
+[src/common/core/QuestionnaireResults/ILS.ts:3](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/core/QuestionnaireResults/ILS.ts#L3)

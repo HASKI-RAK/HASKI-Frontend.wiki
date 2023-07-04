@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/common/store/Slices/AuthSlice.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Slices/AuthSlice.ts#L5)
+[src/common/store/Slices/AuthSlice.ts:5](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Slices/AuthSlice.ts#L5)
 
 ___
 
@@ -39,4 +39,4 @@ ___
 
 #### Defined in
 
-[src/common/store/Slices/AuthSlice.ts:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/7bb0abe/src/common/store/Slices/AuthSlice.ts#L6)
+[src/common/store/Slices/AuthSlice.ts:6](https://github.com/HASKI-RAK/HASKI-Frontend/blob/79e996b/src/common/store/Slices/AuthSlice.ts#L6)
