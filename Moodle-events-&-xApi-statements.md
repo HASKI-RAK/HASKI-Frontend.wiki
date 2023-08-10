@@ -24,7 +24,7 @@ Hi! I'm your first Markdown file in **StackEdit**. If you want to learn about St
 ### User clicked on a course
 '\core\event\course_viewed' => 'core\course_viewed',
 User clicked on any course from the "My courses"-Page
-´´´
+```
 {
     "actor": {
       "name": "Dimitri Bigler",
@@ -98,7 +98,7 @@ User clicked on any course from the "My courses"-Page
       }
     }
   }
-´´´
+```
 ### User clicked on "Dashboard"-Button
 '\core\event\dashboard_viewed' => 'core\dashboard_viewed',
 The Dashboard is always available in the Menubar.
